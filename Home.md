@@ -1,6 +1,10 @@
 <p align="center">
   <a href="https://github.com/luisaveiro/localhost-sonarqube/wiki">
-    <img src="./images/knowledge.svg" alt="Wiki" width="50%">
+    <img 
+      src="https://res.cloudinary.com/luisaveiro/image/upload/v1673639365/GitHub/Locahost%20SonarQube/knowledge_od5wkm.svg"
+      alt="Wiki"
+      width="50%"
+    >
   </a>
 </p>
 
