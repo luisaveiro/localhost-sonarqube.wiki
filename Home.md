@@ -31,7 +31,7 @@ vulnerabilities on 20+ programming languages.
 ## Disclaimer
 
 > **Note**
-> : ***Localhost SonarQube*** wiki is not an official documentation for SonarQube.
+> ***Localhost SonarQube*** wiki is not an official documentation for SonarQube.
 
 ## Setup Guide
 
