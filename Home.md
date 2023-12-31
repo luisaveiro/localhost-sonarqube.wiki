@@ -22,15 +22,15 @@
 
 ## About
 
-This wiki provides useful information to get you start with Localhost SonarQube which utilises [SonarQube](https://www.sonarqube.org/) *Community Edition*.
+This wiki provides useful information to get you started with Localhost SonarQube which utilises [SonarQube](https://www.sonarqube.org/) *Community Edition*.
 
 [SonarQube](https://www.sonarqube.org/) is an open-source platform developed by SonarSource for continuous inspection 
 of code quality to perform automatic reviews with static analysis of code to detect bugs, code smells, and security 
-vulnerabilities on 20+ programming languages.
+vulnerabilities in 20+ programming languages.
 
 ## Disclaimer
 
-> **Note**
+> [!NOTE]  
 > ***Localhost SonarQube*** wiki is not an official documentation for SonarQube.
 
 ## Setup Guide
